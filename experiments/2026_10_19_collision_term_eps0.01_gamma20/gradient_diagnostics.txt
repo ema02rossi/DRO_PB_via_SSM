@@ -1,0 +1,6 @@
+                         median |g|    p99 |g|    max |g| max/median | median loss  max loss |  val ep0  val min  val end
+without collision term          248   1.06e+03   1.72e+03        6.9 |       55.20    347.75 |   276.30    40.63    40.63
+with collision term             349   3.79e+03   9.43e+03       27.0 |      188.85    478.90 |   308.78   157.61   158.87
+
+with collision term: steps where the collision gradient is > 50% of the total gradient norm: 77.2%
+with collision term: steps with zero collision gradient (no pair closer than 1.2): 0.0%

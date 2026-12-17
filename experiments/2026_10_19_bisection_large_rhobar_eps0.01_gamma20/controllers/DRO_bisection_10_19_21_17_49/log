@@ -1,0 +1,250 @@
+2026-10-19 21:17:49,707 
+[INFO] Dataset: n_agents: 2 -- num_rollouts: 30 -- std_ini: 0.20 -- std_process: 0.050 -- time horizon: 100
+[INFO] Plant: spring constant: 1.00 -- use linearized plant: False
+[INFO] Controller using SSM_MASSAIs: dimension of the internal state: 8 -- output_amplification: 1.0 -- gamma_hat: 20
+[INFO] Loss:  alpha_u: 0.000250 -- no collision avoidance -- alpha_obst: 5000.0
+[INFO] Sinkhorn DRO loss: lambda: 5e+05 -- eps: 0.01 -- lambda*eps: 5e+03 -- max samples per x: 4 -- estimator: SG -- reference measure: lebesgue
+[INFO] lambda bisection on [0, 8e+04]: 5 iterations (13 trainings of 200 epochs) -- 10 repeats for Psi_hat (the fixed lambda above is not used)
+[INFO] Optimizer: lr: 2.00e-03 -- epochs: 200, -- batch_size: 5, -- return best model for validation data among logged epochs: True
+ Early stopping disabled
+2026-10-19 21:17:49,716 [INFO] The internal operator emme is of type SSM_MASSAI with 960 parameters.
+2026-10-19 21:17:49,737 Plotting closed-loop trajectories before training the controller...
+2026-10-19 21:17:51,187 [INFO] Number of parameters: 960
+2026-10-19 21:17:51,187 
+[INFO] lambda bisection: rho = 11.0969 -- rho_bar = 0.0277255 -- interior optimum needs 0 < rho_bar < eps*log(m) = 0.0138629
+2026-10-19 21:17:51,187 
+[lambda bisection] training with lambda = 20000 (lambda*eps = 200)
+2026-10-19 21:17:51,190 
+------------ Begin training ------------
+2026-10-19 21:17:53,892 Epoch: 0 --- train loss: 615.08 ---||--- validation loss: 389.91 (best so far) ---||--- elapsed time: 3 s
+2026-10-19 21:18:58,516 Epoch: 20 --- train loss: 301.05 ---||--- validation loss: 153.30 (best so far) ---||--- elapsed time: 67 s
+2026-10-19 21:19:40,028 Epoch: 40 --- train loss: 329.43 ---||--- validation loss: 159.73 ---||--- elapsed time: 109 s
+2026-10-19 21:20:26,039 Epoch: 60 --- train loss: 254.64 ---||--- validation loss: 112.34 (best so far) ---||--- elapsed time: 155 s
+2026-10-19 21:21:23,982 Epoch: 80 --- train loss: 150.37 ---||--- validation loss: 66.07 (best so far) ---||--- elapsed time: 213 s
+2026-10-19 21:22:25,409 Epoch: 100 --- train loss: 100.12 ---||--- validation loss: 52.91 (best so far) ---||--- elapsed time: 274 s
+2026-10-19 21:23:12,466 Epoch: 120 --- train loss: 141.09 ---||--- validation loss: 45.00 (best so far) ---||--- elapsed time: 321 s
+2026-10-19 21:23:55,744 Epoch: 140 --- train loss: 71.50 ---||--- validation loss: 43.47 (best so far) ---||--- elapsed time: 365 s
+2026-10-19 21:24:47,311 Epoch: 160 --- train loss: 137.20 ---||--- validation loss: 44.28 ---||--- elapsed time: 416 s
+2026-10-19 21:25:30,409 Epoch: 180 --- train loss: 82.50 ---||--- validation loss: 40.41 (best so far) ---||--- elapsed time: 459 s
+2026-10-19 21:26:17,467 Epoch: 200 --- train loss: 76.65 ---||--- validation loss: 40.73 ---||--- elapsed time: 506 s
+2026-10-19 21:26:18,751 [lambda bisection] lambda = 20000 -> Psi_hat = 648.7195
+2026-10-19 21:26:18,751 
+[lambda bisection] training with lambda = 40000 (lambda*eps = 400)
+2026-10-19 21:26:18,754 
+------------ Begin training ------------
+2026-10-19 21:26:21,108 Epoch: 0 --- train loss: 572.59 ---||--- validation loss: 383.01 (best so far) ---||--- elapsed time: 2 s
+2026-10-19 21:27:05,011 Epoch: 20 --- train loss: 281.30 ---||--- validation loss: 149.72 (best so far) ---||--- elapsed time: 46 s
+2026-10-19 21:27:56,655 Epoch: 40 --- train loss: 292.62 ---||--- validation loss: 152.71 ---||--- elapsed time: 98 s
+2026-10-19 21:28:45,354 Epoch: 60 --- train loss: 225.17 ---||--- validation loss: 97.35 (best so far) ---||--- elapsed time: 147 s
+2026-10-19 21:29:45,418 Epoch: 80 --- train loss: 139.91 ---||--- validation loss: 63.55 (best so far) ---||--- elapsed time: 207 s
+2026-10-19 21:30:30,629 Epoch: 100 --- train loss: 95.94 ---||--- validation loss: 51.77 (best so far) ---||--- elapsed time: 252 s
+2026-10-19 21:31:17,601 Epoch: 120 --- train loss: 133.12 ---||--- validation loss: 44.13 (best so far) ---||--- elapsed time: 299 s
+2026-10-19 21:32:04,292 Epoch: 140 --- train loss: 67.92 ---||--- validation loss: 42.64 (best so far) ---||--- elapsed time: 346 s
+2026-10-19 21:33:02,909 Epoch: 160 --- train loss: 125.18 ---||--- validation loss: 43.15 ---||--- elapsed time: 404 s
+2026-10-19 21:34:08,299 Epoch: 180 --- train loss: 79.30 ---||--- validation loss: 39.87 (best so far) ---||--- elapsed time: 470 s
+2026-10-19 21:34:53,986 Epoch: 200 --- train loss: 73.19 ---||--- validation loss: 40.79 ---||--- elapsed time: 515 s
+2026-10-19 21:34:55,233 [lambda bisection] lambda = 40000 -> Psi_hat = 1198.8395
+2026-10-19 21:34:55,234 
+[lambda bisection] training with lambda = 60000 (lambda*eps = 600)
+2026-10-19 21:34:55,236 
+------------ Begin training ------------
+2026-10-19 21:34:57,361 Epoch: 0 --- train loss: 556.17 ---||--- validation loss: 380.92 (best so far) ---||--- elapsed time: 2 s
+2026-10-19 21:35:47,348 Epoch: 20 --- train loss: 274.72 ---||--- validation loss: 148.59 (best so far) ---||--- elapsed time: 52 s
+2026-10-19 21:36:40,501 Epoch: 40 --- train loss: 280.35 ---||--- validation loss: 150.02 ---||--- elapsed time: 105 s
+2026-10-19 21:37:35,737 Epoch: 60 --- train loss: 215.88 ---||--- validation loss: 93.51 (best so far) ---||--- elapsed time: 161 s
+2026-10-19 21:38:20,698 Epoch: 80 --- train loss: 136.63 ---||--- validation loss: 62.85 (best so far) ---||--- elapsed time: 205 s
+2026-10-19 21:39:11,560 Epoch: 100 --- train loss: 95.03 ---||--- validation loss: 51.59 (best so far) ---||--- elapsed time: 256 s
+2026-10-19 21:40:04,364 Epoch: 120 --- train loss: 129.88 ---||--- validation loss: 43.91 (best so far) ---||--- elapsed time: 309 s
+2026-10-19 21:40:53,246 Epoch: 140 --- train loss: 66.75 ---||--- validation loss: 42.90 (best so far) ---||--- elapsed time: 358 s
+2026-10-19 21:41:41,182 Epoch: 160 --- train loss: 122.27 ---||--- validation loss: 42.61 (best so far) ---||--- elapsed time: 406 s
+2026-10-19 21:42:26,979 Epoch: 180 --- train loss: 78.55 ---||--- validation loss: 39.74 (best so far) ---||--- elapsed time: 452 s
+2026-10-19 21:43:24,878 Epoch: 200 --- train loss: 72.69 ---||--- validation loss: 40.97 ---||--- elapsed time: 510 s
+2026-10-19 21:43:26,296 [lambda bisection] lambda = 60000 -> Psi_hat = 1752.0577
+2026-10-19 21:43:26,296 
+[lambda bisection] training with lambda = 10000 (lambda*eps = 100)
+2026-10-19 21:43:26,299 
+------------ Begin training ------------
+2026-10-19 21:43:30,468 Epoch: 0 --- train loss: 667.26 ---||--- validation loss: 397.60 (best so far) ---||--- elapsed time: 4 s
+2026-10-19 21:44:30,001 Epoch: 20 --- train loss: 332.42 ---||--- validation loss: 157.92 (best so far) ---||--- elapsed time: 64 s
+2026-10-19 21:45:19,938 Epoch: 40 --- train loss: 386.86 ---||--- validation loss: 163.54 ---||--- elapsed time: 114 s
+2026-10-19 21:46:06,311 Epoch: 60 --- train loss: 292.72 ---||--- validation loss: 131.01 (best so far) ---||--- elapsed time: 160 s
+2026-10-19 21:46:55,872 Epoch: 80 --- train loss: 165.76 ---||--- validation loss: 69.95 (best so far) ---||--- elapsed time: 210 s
+2026-10-19 21:47:40,396 Epoch: 100 --- train loss: 107.43 ---||--- validation loss: 53.78 (best so far) ---||--- elapsed time: 254 s
+2026-10-19 21:48:31,307 Epoch: 120 --- train loss: 151.56 ---||--- validation loss: 46.35 (best so far) ---||--- elapsed time: 305 s
+2026-10-19 21:49:18,824 Epoch: 140 --- train loss: 77.18 ---||--- validation loss: 47.18 ---||--- elapsed time: 353 s
+2026-10-19 21:50:04,344 Epoch: 160 --- train loss: 154.45 ---||--- validation loss: 43.69 (best so far) ---||--- elapsed time: 398 s
+2026-10-19 21:50:48,617 Epoch: 180 --- train loss: 93.93 ---||--- validation loss: 42.00 (best so far) ---||--- elapsed time: 442 s
+2026-10-19 21:51:42,231 Epoch: 200 --- train loss: 84.26 ---||--- validation loss: 41.02 (best so far) ---||--- elapsed time: 496 s
+2026-10-19 21:51:43,909 [lambda bisection] lambda = 10000 -> Psi_hat = 376.6672
+2026-10-19 21:51:43,909 
+[lambda bisection] training with lambda = 30000 (lambda*eps = 300)
+2026-10-19 21:51:43,912 
+------------ Begin training ------------
+2026-10-19 21:51:46,632 Epoch: 0 --- train loss: 587.93 ---||--- validation loss: 385.60 (best so far) ---||--- elapsed time: 3 s
+2026-10-19 21:52:45,443 Epoch: 20 --- train loss: 287.43 ---||--- validation loss: 151.03 (best so far) ---||--- elapsed time: 62 s
+2026-10-19 21:53:45,510 Epoch: 40 --- train loss: 300.27 ---||--- validation loss: 150.81 (best so far) ---||--- elapsed time: 122 s
+2026-10-19 21:59:05,905 Epoch: 60 --- train loss: 211.31 ---||--- validation loss: 87.32 (best so far) ---||--- elapsed time: 442 s
+2026-10-19 22:01:51,115 Epoch: 80 --- train loss: 141.48 ---||--- validation loss: 61.94 (best so far) ---||--- elapsed time: 607 s
+2026-10-19 22:02:36,599 Epoch: 100 --- train loss: 98.01 ---||--- validation loss: 49.37 (best so far) ---||--- elapsed time: 653 s
+2026-10-19 22:03:25,707 Epoch: 120 --- train loss: 131.82 ---||--- validation loss: 44.20 (best so far) ---||--- elapsed time: 702 s
+2026-10-19 22:04:15,512 Epoch: 140 --- train loss: 68.30 ---||--- validation loss: 42.37 (best so far) ---||--- elapsed time: 752 s
+2026-10-19 22:05:08,253 Epoch: 160 --- train loss: 129.47 ---||--- validation loss: 42.82 ---||--- elapsed time: 804 s
+2026-10-19 22:06:02,102 Epoch: 180 --- train loss: 80.24 ---||--- validation loss: 40.41 (best so far) ---||--- elapsed time: 858 s
+2026-10-19 22:06:47,960 Epoch: 200 --- train loss: 73.75 ---||--- validation loss: 40.01 (best so far) ---||--- elapsed time: 904 s
+2026-10-19 22:06:49,283 [lambda bisection] lambda = 30000 -> Psi_hat = 921.9534
+2026-10-19 22:06:49,284 [lambda bisection] iteration 1/5: interval [0, 4e+04], best lambda so far 1e+04 (Psi = 376.6672)
+2026-10-19 22:06:49,284 
+[lambda bisection] training with lambda = 5000 (lambda*eps = 50)
+2026-10-19 22:06:49,286 
+------------ Begin training ------------
+2026-10-19 22:06:51,542 Epoch: 0 --- train loss: 710.28 ---||--- validation loss: 410.58 (best so far) ---||--- elapsed time: 2 s
+2026-10-19 22:07:36,759 Epoch: 20 --- train loss: 362.42 ---||--- validation loss: 158.85 (best so far) ---||--- elapsed time: 47 s
+2026-10-19 22:08:30,884 Epoch: 40 --- train loss: 434.19 ---||--- validation loss: 162.34 ---||--- elapsed time: 102 s
+2026-10-19 22:09:17,960 Epoch: 60 --- train loss: 304.70 ---||--- validation loss: 121.52 (best so far) ---||--- elapsed time: 149 s
+2026-10-19 22:10:06,952 Epoch: 80 --- train loss: 187.83 ---||--- validation loss: 69.41 (best so far) ---||--- elapsed time: 198 s
+2026-10-19 22:11:04,147 Epoch: 100 --- train loss: 124.79 ---||--- validation loss: 53.11 (best so far) ---||--- elapsed time: 255 s
+2026-10-19 22:12:15,606 Epoch: 120 --- train loss: 162.06 ---||--- validation loss: 47.79 (best so far) ---||--- elapsed time: 326 s
+2026-10-19 22:13:17,729 Epoch: 140 --- train loss: 83.10 ---||--- validation loss: 46.99 (best so far) ---||--- elapsed time: 388 s
+2026-10-19 22:14:11,606 Epoch: 160 --- train loss: 174.43 ---||--- validation loss: 43.43 (best so far) ---||--- elapsed time: 442 s
+2026-10-19 22:15:03,190 Epoch: 180 --- train loss: 114.98 ---||--- validation loss: 45.26 ---||--- elapsed time: 494 s
+2026-10-19 22:15:55,848 Epoch: 200 --- train loss: 95.21 ---||--- validation loss: 41.78 (best so far) ---||--- elapsed time: 547 s
+2026-10-19 22:15:57,196 [lambda bisection] lambda = 5000 -> Psi_hat = 249.2569
+2026-10-19 22:15:57,196 
+[lambda bisection] training with lambda = 15000 (lambda*eps = 150)
+2026-10-19 22:15:57,198 
+------------ Begin training ------------
+2026-10-19 22:15:59,653 Epoch: 0 --- train loss: 636.42 ---||--- validation loss: 391.87 (best so far) ---||--- elapsed time: 2 s
+2026-10-19 22:16:48,918 Epoch: 20 --- train loss: 313.69 ---||--- validation loss: 155.50 (best so far) ---||--- elapsed time: 52 s
+2026-10-19 22:17:47,358 Epoch: 40 --- train loss: 351.93 ---||--- validation loss: 162.12 ---||--- elapsed time: 110 s
+2026-10-19 22:19:15,172 Epoch: 60 --- train loss: 268.56 ---||--- validation loss: 119.49 (best so far) ---||--- elapsed time: 198 s
+2026-10-19 22:20:31,992 Epoch: 80 --- train loss: 155.64 ---||--- validation loss: 67.12 (best so far) ---||--- elapsed time: 275 s
+2026-10-19 22:21:24,665 Epoch: 100 --- train loss: 102.20 ---||--- validation loss: 53.50 (best so far) ---||--- elapsed time: 327 s
+2026-10-19 22:22:21,538 Epoch: 120 --- train loss: 143.63 ---||--- validation loss: 45.49 (best so far) ---||--- elapsed time: 384 s
+2026-10-19 22:23:07,528 Epoch: 140 --- train loss: 74.31 ---||--- validation loss: 44.73 (best so far) ---||--- elapsed time: 430 s
+2026-10-19 22:23:52,311 Epoch: 160 --- train loss: 145.85 ---||--- validation loss: 44.43 (best so far) ---||--- elapsed time: 475 s
+2026-10-19 22:24:38,511 Epoch: 180 --- train loss: 85.83 ---||--- validation loss: 40.92 (best so far) ---||--- elapsed time: 521 s
+2026-10-19 22:25:28,874 Epoch: 200 --- train loss: 79.17 ---||--- validation loss: 40.67 (best so far) ---||--- elapsed time: 572 s
+2026-10-19 22:25:30,245 [lambda bisection] lambda = 15000 -> Psi_hat = 510.4068
+2026-10-19 22:25:30,245 [lambda bisection] iteration 2/5: interval [0, 2e+04], best lambda so far 5000 (Psi = 249.2569)
+2026-10-19 22:25:30,245 
+[lambda bisection] training with lambda = 2500 (lambda*eps = 25)
+2026-10-19 22:25:30,247 
+------------ Begin training ------------
+2026-10-19 22:25:32,662 Epoch: 0 --- train loss: 735.90 ---||--- validation loss: 418.32 (best so far) ---||--- elapsed time: 2 s
+2026-10-19 22:26:23,883 Epoch: 20 --- train loss: 385.34 ---||--- validation loss: 160.81 (best so far) ---||--- elapsed time: 54 s
+2026-10-19 22:27:09,265 Epoch: 40 --- train loss: 476.76 ---||--- validation loss: 164.74 ---||--- elapsed time: 99 s
+2026-10-19 22:28:00,342 Epoch: 60 --- train loss: 356.69 ---||--- validation loss: 149.68 (best so far) ---||--- elapsed time: 150 s
+2026-10-19 22:28:48,319 Epoch: 80 --- train loss: 203.65 ---||--- validation loss: 74.47 (best so far) ---||--- elapsed time: 198 s
+2026-10-19 22:30:33,410 Epoch: 100 --- train loss: 142.53 ---||--- validation loss: 54.53 (best so far) ---||--- elapsed time: 303 s
+2026-10-19 22:31:30,558 Epoch: 120 --- train loss: 190.40 ---||--- validation loss: 48.15 (best so far) ---||--- elapsed time: 360 s
+2026-10-19 22:32:42,699 Epoch: 140 --- train loss: 92.11 ---||--- validation loss: 48.70 ---||--- elapsed time: 432 s
+2026-10-19 22:33:29,998 Epoch: 160 --- train loss: 189.19 ---||--- validation loss: 43.62 (best so far) ---||--- elapsed time: 480 s
+2026-10-19 22:34:24,260 Epoch: 180 --- train loss: 127.44 ---||--- validation loss: 45.65 ---||--- elapsed time: 534 s
+2026-10-19 22:35:32,014 Epoch: 200 --- train loss: 108.94 ---||--- validation loss: 41.79 (best so far) ---||--- elapsed time: 602 s
+2026-10-19 22:35:33,384 [lambda bisection] lambda = 2500 -> Psi_hat = 191.3849
+2026-10-19 22:35:33,384 
+[lambda bisection] training with lambda = 7500 (lambda*eps = 75)
+2026-10-19 22:35:33,386 
+------------ Begin training ------------
+2026-10-19 22:35:35,936 Epoch: 0 --- train loss: 687.25 ---||--- validation loss: 401.67 (best so far) ---||--- elapsed time: 3 s
+2026-10-19 22:36:35,332 Epoch: 20 --- train loss: 346.42 ---||--- validation loss: 159.40 (best so far) ---||--- elapsed time: 62 s
+2026-10-19 22:37:38,210 Epoch: 40 --- train loss: 408.53 ---||--- validation loss: 164.84 ---||--- elapsed time: 125 s
+2026-10-19 22:38:24,706 Epoch: 60 --- train loss: 308.56 ---||--- validation loss: 136.83 (best so far) ---||--- elapsed time: 171 s
+2026-10-19 22:39:10,200 Epoch: 80 --- train loss: 173.05 ---||--- validation loss: 72.44 (best so far) ---||--- elapsed time: 217 s
+2026-10-19 22:39:59,565 Epoch: 100 --- train loss: 110.92 ---||--- validation loss: 54.78 (best so far) ---||--- elapsed time: 266 s
+2026-10-19 22:41:14,538 Epoch: 120 --- train loss: 161.53 ---||--- validation loss: 47.18 (best so far) ---||--- elapsed time: 341 s
+2026-10-19 22:47:35,128 Epoch: 140 --- train loss: 77.49 ---||--- validation loss: 47.43 ---||--- elapsed time: 722 s
+2026-10-19 22:49:20,071 Epoch: 160 --- train loss: 162.75 ---||--- validation loss: 43.90 (best so far) ---||--- elapsed time: 827 s
+2026-10-19 22:50:25,920 Epoch: 180 --- train loss: 99.49 ---||--- validation loss: 42.89 (best so far) ---||--- elapsed time: 893 s
+2026-10-19 22:51:17,219 Epoch: 200 --- train loss: 88.44 ---||--- validation loss: 41.32 (best so far) ---||--- elapsed time: 944 s
+2026-10-19 22:51:18,543 [lambda bisection] lambda = 7500 -> Psi_hat = 311.4726
+2026-10-19 22:51:18,543 [lambda bisection] iteration 3/5: interval [0, 1e+04], best lambda so far 2500 (Psi = 191.3849)
+2026-10-19 22:51:18,543 
+[lambda bisection] training with lambda = 1250 (lambda*eps = 12.5)
+2026-10-19 22:51:18,546 
+------------ Begin training ------------
+2026-10-19 22:51:20,835 Epoch: 0 --- train loss: 750.90 ---||--- validation loss: 420.88 (best so far) ---||--- elapsed time: 2 s
+2026-10-19 22:52:06,071 Epoch: 20 --- train loss: 398.98 ---||--- validation loss: 162.52 (best so far) ---||--- elapsed time: 48 s
+2026-10-19 22:52:52,573 Epoch: 40 --- train loss: 498.87 ---||--- validation loss: 166.32 ---||--- elapsed time: 94 s
+2026-10-19 22:53:41,962 Epoch: 60 --- train loss: 375.26 ---||--- validation loss: 152.82 (best so far) ---||--- elapsed time: 143 s
+2026-10-19 22:54:41,279 Epoch: 80 --- train loss: 220.02 ---||--- validation loss: 75.99 (best so far) ---||--- elapsed time: 203 s
+2026-10-19 22:56:21,349 Epoch: 100 --- train loss: 156.52 ---||--- validation loss: 55.88 (best so far) ---||--- elapsed time: 303 s
+2026-10-19 22:57:43,453 Epoch: 120 --- train loss: 208.06 ---||--- validation loss: 48.75 (best so far) ---||--- elapsed time: 385 s
+2026-10-19 22:59:13,157 Epoch: 140 --- train loss: 103.19 ---||--- validation loss: 47.99 (best so far) ---||--- elapsed time: 475 s
+2026-10-19 23:00:13,938 Epoch: 160 --- train loss: 200.11 ---||--- validation loss: 44.14 (best so far) ---||--- elapsed time: 535 s
+2026-10-19 23:00:58,616 Epoch: 180 --- train loss: 136.85 ---||--- validation loss: 45.86 ---||--- elapsed time: 580 s
+2026-10-19 23:01:43,408 Epoch: 200 --- train loss: 122.75 ---||--- validation loss: 42.43 (best so far) ---||--- elapsed time: 625 s
+2026-10-19 23:01:44,725 [lambda bisection] lambda = 1250 -> Psi_hat = 166.4256
+2026-10-19 23:01:44,725 
+[lambda bisection] training with lambda = 3750 (lambda*eps = 37.5)
+2026-10-19 23:01:44,728 
+------------ Begin training ------------
+2026-10-19 23:01:46,943 Epoch: 0 --- train loss: 722.66 ---||--- validation loss: 415.09 (best so far) ---||--- elapsed time: 2 s
+2026-10-19 23:02:38,786 Epoch: 20 --- train loss: 373.46 ---||--- validation loss: 159.71 (best so far) ---||--- elapsed time: 54 s
+2026-10-19 23:03:22,668 Epoch: 40 --- train loss: 453.29 ---||--- validation loss: 165.61 ---||--- elapsed time: 98 s
+2026-10-19 23:04:21,532 Epoch: 60 --- train loss: 340.67 ---||--- validation loss: 147.32 (best so far) ---||--- elapsed time: 157 s
+2026-10-19 23:05:18,375 Epoch: 80 --- train loss: 193.71 ---||--- validation loss: 73.31 (best so far) ---||--- elapsed time: 214 s
+2026-10-19 23:06:02,165 Epoch: 100 --- train loss: 130.87 ---||--- validation loss: 54.54 (best so far) ---||--- elapsed time: 257 s
+2026-10-19 23:06:48,279 Epoch: 120 --- train loss: 175.69 ---||--- validation loss: 48.17 (best so far) ---||--- elapsed time: 304 s
+2026-10-19 23:07:32,913 Epoch: 140 --- train loss: 85.76 ---||--- validation loss: 49.44 ---||--- elapsed time: 348 s
+2026-10-19 23:08:16,862 Epoch: 160 --- train loss: 182.48 ---||--- validation loss: 43.57 (best so far) ---||--- elapsed time: 392 s
+2026-10-19 23:09:01,033 Epoch: 180 --- train loss: 119.13 ---||--- validation loss: 45.30 ---||--- elapsed time: 436 s
+2026-10-19 23:09:44,889 Epoch: 200 --- train loss: 101.68 ---||--- validation loss: 41.98 (best so far) ---||--- elapsed time: 480 s
+2026-10-19 23:09:46,200 [lambda bisection] lambda = 3750 -> Psi_hat = 220.0254
+2026-10-19 23:09:46,200 [lambda bisection] iteration 4/5: interval [0, 5000], best lambda so far 1250 (Psi = 166.4256)
+2026-10-19 23:09:46,200 
+[lambda bisection] training with lambda = 625 (lambda*eps = 6.25)
+2026-10-19 23:09:46,203 
+------------ Begin training ------------
+2026-10-19 23:09:48,500 Epoch: 0 --- train loss: 759.71 ---||--- validation loss: 418.30 (best so far) ---||--- elapsed time: 2 s
+2026-10-19 23:10:35,174 Epoch: 20 --- train loss: 408.23 ---||--- validation loss: 163.70 (best so far) ---||--- elapsed time: 49 s
+2026-10-19 23:11:19,239 Epoch: 40 --- train loss: 505.65 ---||--- validation loss: 167.60 ---||--- elapsed time: 93 s
+2026-10-19 23:12:03,194 Epoch: 60 --- train loss: 385.77 ---||--- validation loss: 154.48 (best so far) ---||--- elapsed time: 137 s
+2026-10-19 23:12:47,125 Epoch: 80 --- train loss: 226.97 ---||--- validation loss: 78.11 (best so far) ---||--- elapsed time: 181 s
+2026-10-19 23:13:31,735 Epoch: 100 --- train loss: 164.05 ---||--- validation loss: 55.77 (best so far) ---||--- elapsed time: 226 s
+2026-10-19 23:14:16,220 Epoch: 120 --- train loss: 219.97 ---||--- validation loss: 48.98 (best so far) ---||--- elapsed time: 270 s
+2026-10-19 23:15:00,305 Epoch: 140 --- train loss: 105.64 ---||--- validation loss: 48.13 (best so far) ---||--- elapsed time: 314 s
+2026-10-19 23:15:44,153 Epoch: 160 --- train loss: 206.03 ---||--- validation loss: 44.74 (best so far) ---||--- elapsed time: 358 s
+2026-10-19 23:16:29,335 Epoch: 180 --- train loss: 145.64 ---||--- validation loss: 45.81 ---||--- elapsed time: 403 s
+2026-10-19 23:17:14,100 Epoch: 200 --- train loss: 130.25 ---||--- validation loss: 42.81 (best so far) ---||--- elapsed time: 448 s
+2026-10-19 23:17:15,387 [lambda bisection] lambda = 625 -> Psi_hat = 155.8803
+2026-10-19 23:17:15,387 
+[lambda bisection] training with lambda = 1875 (lambda*eps = 18.75)
+2026-10-19 23:17:15,390 
+------------ Begin training ------------
+2026-10-19 23:17:17,722 Epoch: 0 --- train loss: 743.19 ---||--- validation loss: 420.02 (best so far) ---||--- elapsed time: 2 s
+2026-10-19 23:18:01,925 Epoch: 20 --- train loss: 391.54 ---||--- validation loss: 161.68 (best so far) ---||--- elapsed time: 47 s
+2026-10-19 23:18:58,455 Epoch: 40 --- train loss: 488.32 ---||--- validation loss: 165.57 ---||--- elapsed time: 103 s
+2026-10-19 23:19:43,028 Epoch: 60 --- train loss: 365.29 ---||--- validation loss: 151.08 (best so far) ---||--- elapsed time: 148 s
+2026-10-19 23:20:29,988 Epoch: 80 --- train loss: 211.74 ---||--- validation loss: 75.78 (best so far) ---||--- elapsed time: 195 s
+2026-10-19 23:21:22,175 Epoch: 100 --- train loss: 150.11 ---||--- validation loss: 55.05 (best so far) ---||--- elapsed time: 247 s
+2026-10-19 23:22:16,212 Epoch: 120 --- train loss: 197.96 ---||--- validation loss: 48.52 (best so far) ---||--- elapsed time: 301 s
+2026-10-19 23:23:00,160 Epoch: 140 --- train loss: 97.57 ---||--- validation loss: 48.18 (best so far) ---||--- elapsed time: 345 s
+2026-10-19 23:23:44,141 Epoch: 160 --- train loss: 193.90 ---||--- validation loss: 43.93 (best so far) ---||--- elapsed time: 389 s
+2026-10-19 23:24:43,550 Epoch: 180 --- train loss: 133.31 ---||--- validation loss: 46.12 ---||--- elapsed time: 448 s
+2026-10-19 23:25:27,296 Epoch: 200 --- train loss: 116.20 ---||--- validation loss: 42.26 (best so far) ---||--- elapsed time: 492 s
+2026-10-19 23:25:28,611 [lambda bisection] lambda = 1875 -> Psi_hat = 178.6487
+2026-10-19 23:25:28,611 [lambda bisection] iteration 5/5: interval [0, 2500], best lambda so far 625 (Psi = 155.8803)
+2026-10-19 23:25:28,611 
+[INFO] lambda bisection finished: 13 controllers trained
+2026-10-19 23:25:28,611     lambda = 625          Psi_hat = 155.8803   <-- lambda*
+2026-10-19 23:25:28,612     lambda = 1250         Psi_hat = 166.4256
+2026-10-19 23:25:28,612     lambda = 1875         Psi_hat = 178.6487
+2026-10-19 23:25:28,612     lambda = 2500         Psi_hat = 191.3849
+2026-10-19 23:25:28,612     lambda = 3750         Psi_hat = 220.0254
+2026-10-19 23:25:28,612     lambda = 5000         Psi_hat = 249.2569
+2026-10-19 23:25:28,612     lambda = 7500         Psi_hat = 311.4726
+2026-10-19 23:25:28,612     lambda = 10000        Psi_hat = 376.6672
+2026-10-19 23:25:28,612     lambda = 15000        Psi_hat = 510.4068
+2026-10-19 23:25:28,612     lambda = 20000        Psi_hat = 648.7195
+2026-10-19 23:25:28,612     lambda = 30000        Psi_hat = 921.9534
+2026-10-19 23:25:28,612     lambda = 40000        Psi_hat = 1198.8395
+2026-10-19 23:25:28,612     lambda = 60000        Psi_hat = 1752.0577
+2026-10-19 23:25:28,682 [INFO] saved trained model.
+2026-10-19 23:25:28,682 
+[INFO] evaluating the trained controller on 23 training rollouts.
+2026-10-19 23:25:28,810 Loss: 38.9200 -- Number of collisions = 303
+2026-10-19 23:25:28,810 
+[INFO] evaluating the trained controller on 500 test rollouts.
+2026-10-19 23:25:28,977 Loss: 42.0765 -- Number of collisions = 6627
+2026-10-19 23:25:28,977 Plotting closed-loop trajectories using the trained controller...

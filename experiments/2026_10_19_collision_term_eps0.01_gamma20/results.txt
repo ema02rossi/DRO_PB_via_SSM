@@ -1,0 +1,7 @@
+run          |  val ep0 val best  @ep  val end | set       loss  track+u     obst  collis.  median     p90      max  #coll max|u|
+DRO ε = 0.01 |   263.46   155.34  180   171.90 | train   164.82    16.76   133.17    14.89  144.55  248.33    265.8     80  52.49
+DRO ε = 0.01 |   263.46   155.34  180   171.90 | test    171.18    16.67   141.66    12.84  156.17  255.67    488.3   1790  54.51
+PB           |   294.71   154.92  160   304.30 | train   167.81    17.99   119.28    30.55  145.50  252.87    412.1    147  26.94
+PB           |   294.71   154.92  160   304.30 | test    188.52    17.84   128.55    42.14  161.54  298.16   1089.4   3518  27.79
+
+loss = tracking + control + obstacles + collision term (alpha_col 100, min_dist 1); #coll = robot-robot collisions (distance < 1); returned model = best validation among logged epochs

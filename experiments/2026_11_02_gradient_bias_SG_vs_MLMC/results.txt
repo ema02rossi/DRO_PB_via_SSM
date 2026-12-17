@@ -1,0 +1,27 @@
+LTI: n_x = 3, T = 10, stacked dim d = 30; batch n = 100; experiments per setting = 1000
+eps = 0.01, nu = N(0, I), lam = 77.69 (5.0 x the minimum 15.54), lam*eps = 0.7769
+K = finite-horizon LQR (causal); ||G_exact||_F = 0.1709
+check of the gradient formula against autograd of the closed-form F: relative difference 6.98e-16
+
+estimator    L  samples/w |  mean projected error (rel.) | ||mean error||/||G||  mean ||error||/||G||
+SG           1       2.00 |    -2.1271e-01 ±   1.47e-02 |           2.9113e-01            1.2002e+00
+RT-MLMC      1       1.33 |    -2.2920e-01 ±   2.38e-02 |           2.9730e-01            1.8731e+00
+SG           2       4.00 |    -1.3910e-01 ±   1.23e-02 |           2.0445e-01            9.9115e-01
+RT-MLMC      2       1.71 |    -1.5613e-01 ±   2.67e-02 |           2.1875e-01            2.1560e+00
+SG           3       8.00 |    -8.5623e-02 ±   9.90e-03 |           1.4185e-01            7.8639e-01
+RT-MLMC      3       2.13 |    -9.0377e-02 ±   3.02e-02 |           1.3728e-01            2.4018e+00
+SG           4      16.00 |    -4.1033e-02 ±   7.97e-03 |           8.5412e-02            6.1859e-01
+RT-MLMC      4       2.58 |    -3.4187e-02 ±   3.57e-02 |           1.1567e-01            2.5711e+00
+SG           5      32.00 |    -2.5952e-02 ±   6.42e-03 |           4.6700e-02            4.7555e-01
+RT-MLMC      5       3.05 |    -2.0520e-02 ±   3.53e-02 |           9.8877e-02            2.6206e+00
+SG           6      64.00 |    -1.4830e-02 ±   4.74e-03 |           3.1996e-02            3.5844e-01
+RT-MLMC      6       3.53 |    -1.3839e-03 ±   3.77e-02 |           8.5703e-02            2.7551e+00
+SG           7     128.00 |    -1.1825e-02 ±   3.65e-03 |           1.6812e-02            2.6484e-01
+RT-MLMC      7       4.02 |    -7.3631e-03 ±   3.72e-02 |           9.4811e-02            2.7799e+00
+SG           8     256.00 |    -3.3416e-03 ±   2.77e-03 |           9.0721e-03            1.9560e-01
+RT-MLMC      8       4.51 |    -8.0642e-03 ±   3.68e-02 |           8.4779e-02            2.7672e+00
+RMLMC        -       2.20 |    -3.8010e-02 ±   4.68e-02 |           1.4585e-01            3.3187e+00
+
+mean projected error = mean over experiments of <G_est - G_exact, G_exact>/||G_exact||^2 (signed, relative); ± 95% CI. A CI that excludes 0 means a bias.
+||mean error||/||G|| = norm of the error averaged over the experiments (bias + residual noise ~ 1/sqrt(experiments)).
+samples/w: SG 2^L; RT-MLMC expected (L+1)/(2-2^-L); RMLMC expected sum_l p_l 2^l (r = 1.5, cap 16).

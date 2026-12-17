@@ -1,0 +1,27 @@
+2026-11-17 16:51:39,603 [INFO] arguments: random_seed=5, num_threads=4, run_name=perf_boost_franka_dro_eps1e-4_lam1e4, init_from=perf_boost_franka_2cyl_6s_g100_20pts_11_17_13_32_10, num_rollouts=30, validation_frac=0.25, substeps=10, horizon=6.0, dim_internal=8, output_amplification=5.0, massai_gamma=100.0, saturate_u=True, q_weight=1.0, dq_weight=0.1, alpha_u=0.001, alpha_obst=5.0, act_dist=0.15, obstacle_centers=[0.217082, 0.217082, 0.217082, -0.217082], obstacle_radius=0.12, barrier_delta=0.001, points_per_segment=4, alpha_jl=1000.0, jl_margin=0.1, dro=True, sinkhorn_lambda=10000.0, sinkhorn_eps=0.0001, sinkhorn_level=2, sinkhorn_estimator=SG, sinkhorn_reference=lebesgue, batch_size=5, epochs=200, lr=0.002, log_epoch=20, return_best=True, early_stopping=True, n_logs_no_change=5, tol_percentage=0.05
+2026-11-17 16:51:39,606 [INFO] dataset dataset_100Hz.pt: 23 train and 7 validation rollouts of 600 steps (PB at 100 Hz, horizon 6.00 s)
+2026-11-17 16:51:39,610 [INFO] controller: SSM_MASSAI with 1008 parameters
+2026-11-17 16:51:39,617 [INFO] controller initialized from /home/ema02rossi/Desktop/Tesi di laurea Magistrale/DRO_PB_via_SSM/plants/franka/saved_results/perf_boost_franka_2cyl_6s_g100_20pts_11_17_13_32_10 (Adam state loaded)
+2026-11-17 16:51:39,618 
+[INFO] before training
+2026-11-17 16:51:39,827     PD only (u = 0), validation      loss = 101.3120 -- collisions: 305 time steps in 7/7 rollouts -- min distance from the surface = -0.1185 m -- joint limits exceeded: 0 time steps in 0 rollouts -- max |u| = 0.0 Nm
+2026-11-17 16:51:40,890     initial PB (loaded), validation  loss = 6.7403 -- collisions: 33 time steps in 2/7 rollouts -- min distance from the surface = -0.0310 m -- joint limits exceeded: 0 time steps in 0 rollouts -- max |u| = 87.0 Nm
+2026-11-17 16:51:40,891 
+------------ Begin training ------------
+2026-11-17 16:52:08,162 Epoch: 0 --- train loss: 6.31 ---||--- validation loss: 7.07 (best so far) ---||--- elapsed time: 27 s
+2026-11-17 17:00:41,317 Epoch: 20 --- train loss: 5.91 ---||--- validation loss: 6.28 (best so far) ---||--- elapsed time: 540 s
+2026-11-17 17:09:27,997 Epoch: 40 --- train loss: 6.33 ---||--- validation loss: 5.91 (best so far) ---||--- elapsed time: 1067 s
+2026-11-17 17:18:15,012 Epoch: 60 --- train loss: 8.92 ---||--- validation loss: 6.13 ---||--- elapsed time: 1594 s
+2026-11-17 17:26:50,899 Epoch: 80 --- train loss: 5.13 ---||--- validation loss: 5.94 ---||--- elapsed time: 2110 s
+2026-11-17 17:35:40,134 Epoch: 100 --- train loss: 7.47 ---||--- validation loss: 5.75 (best so far) ---||--- elapsed time: 2639 s
+2026-11-17 17:44:21,686 Epoch: 120 --- train loss: 6.49 ---||--- validation loss: 5.77 ---||--- elapsed time: 3161 s
+2026-11-17 17:53:42,134 Epoch: 140 --- train loss: 5.26 ---||--- validation loss: 6.08 ---||--- elapsed time: 3721 s
+2026-11-17 18:02:41,363 Epoch: 160 --- train loss: 5.51 ---||--- validation loss: 5.54 (best so far) ---||--- elapsed time: 4260 s
+2026-11-17 18:11:09,236 Epoch: 180 --- train loss: 7.27 ---||--- validation loss: 5.48 (best so far) ---||--- elapsed time: 4768 s
+2026-11-17 18:19:35,342 Epoch: 200 --- train loss: 5.77 ---||--- validation loss: 5.54 ---||--- elapsed time: 5274 s
+2026-11-17 18:19:35,466 [INFO] saved trained model.
+2026-11-17 18:19:35,466 
+[INFO] after training
+2026-11-17 18:19:36,893     trained PB, train                loss = 4.0068 -- collisions: 0 time steps in 0/23 rollouts -- min distance from the surface = 0.0144 m -- joint limits exceeded: 0 time steps in 0 rollouts -- max |u| = 87.0 Nm
+2026-11-17 18:19:37,875     trained PB, validation           loss = 5.4778 -- collisions: 17 time steps in 1/7 rollouts -- min distance from the surface = -0.0187 m -- joint limits exceeded: 0 time steps in 0 rollouts -- max |u| = 87.0 Nm
+2026-11-17 18:19:38,178 [INFO] results saved in /home/ema02rossi/Desktop/Tesi di laurea Magistrale/DRO_PB_via_SSM/plants/franka/saved_results/perf_boost_franka_dro_eps1e-4_lam1e4_11_17_16_51_39

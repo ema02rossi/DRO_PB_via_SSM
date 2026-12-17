@@ -1,0 +1,32 @@
+2026-10-19 19:19:44,957 
+[INFO] Dataset: n_agents: 2 -- num_rollouts: 30 -- std_ini: 0.20 -- std_process: 0.050 -- time horizon: 100
+[INFO] Plant: spring constant: 1.00 -- use linearized plant: False
+[INFO] Controller using SSM_MASSAIs: dimension of the internal state: 8 -- output_amplification: 1.0 -- gamma_hat: 20
+[INFO] Loss:  alpha_u: 0.000250 -- alpha_col: 100 -- alpha_obst: 5000.0
+[INFO] Sinkhorn DRO loss: lambda: 1.85e+04 -- eps: 0.01 -- lambda*eps: 185 -- max samples per x: 4 -- estimator: SG -- reference measure: lebesgue
+[INFO] Optimizer: lr: 2.00e-03 -- epochs: 200, -- batch_size: 5, -- return best model for validation data among logged epochs: True
+ Early stopping disabled
+2026-10-19 19:19:44,966 [INFO] The internal operator emme is of type SSM_MASSAI with 960 parameters.
+2026-10-19 19:19:44,984 Plotting closed-loop trajectories before training the controller...
+2026-10-19 19:19:47,497 [INFO] Number of parameters: 960
+2026-10-19 19:19:47,497 
+------------ Begin training ------------
+2026-10-19 19:19:52,982 Epoch: 0 --- train loss: 615.45 ---||--- validation loss: 263.46 (best so far) ---||--- elapsed time: 5 s
+2026-10-19 19:21:15,922 Epoch: 20 --- train loss: 506.73 ---||--- validation loss: 257.89 (best so far) ---||--- elapsed time: 88 s
+2026-10-19 19:22:34,282 Epoch: 40 --- train loss: 484.93 ---||--- validation loss: 293.22 ---||--- elapsed time: 167 s
+2026-10-19 19:23:51,653 Epoch: 60 --- train loss: 376.41 ---||--- validation loss: 295.41 ---||--- elapsed time: 244 s
+2026-10-19 19:25:14,216 Epoch: 80 --- train loss: 866.59 ---||--- validation loss: 311.18 ---||--- elapsed time: 327 s
+2026-10-19 19:26:47,949 Epoch: 100 --- train loss: 474.77 ---||--- validation loss: 186.11 (best so far) ---||--- elapsed time: 420 s
+2026-10-19 19:28:13,236 Epoch: 120 --- train loss: 461.54 ---||--- validation loss: 185.05 (best so far) ---||--- elapsed time: 506 s
+2026-10-19 19:29:30,694 Epoch: 140 --- train loss: 557.81 ---||--- validation loss: 159.84 (best so far) ---||--- elapsed time: 583 s
+2026-10-19 19:30:56,669 Epoch: 160 --- train loss: 400.00 ---||--- validation loss: 158.61 (best so far) ---||--- elapsed time: 669 s
+2026-10-19 19:32:09,129 Epoch: 180 --- train loss: 365.28 ---||--- validation loss: 155.34 (best so far) ---||--- elapsed time: 742 s
+2026-10-19 19:33:08,536 Epoch: 200 --- train loss: 364.49 ---||--- validation loss: 171.90 ---||--- elapsed time: 801 s
+2026-10-19 19:33:08,570 [INFO] saved trained model.
+2026-10-19 19:33:08,570 
+[INFO] evaluating the trained controller on 23 training rollouts.
+2026-10-19 19:33:09,048 Loss: 164.8170 -- Number of collisions = 80
+2026-10-19 19:33:09,048 
+[INFO] evaluating the trained controller on 500 test rollouts.
+2026-10-19 19:33:09,260 Loss: 171.1762 -- Number of collisions = 1790
+2026-10-19 19:33:09,260 Plotting closed-loop trajectories using the trained controller...

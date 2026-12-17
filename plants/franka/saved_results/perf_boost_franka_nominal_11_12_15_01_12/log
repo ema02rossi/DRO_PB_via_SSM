@@ -1,0 +1,26 @@
+2026-11-12 15:01:12,162 [INFO] arguments: random_seed=5, num_threads=4, run_name=None, num_rollouts=30, validation_frac=0.25, horizon=3.0, dim_internal=8, output_amplification=50.0, massai_gamma=1000.0, q_weight=1.0, dq_weight=0.1, alpha_u=0.001, alpha_obst=10.0, act_dist=0.15, barrier_delta=0.001, dro=False, sinkhorn_lambda=500000.0, sinkhorn_eps=0.0001, sinkhorn_level=2, sinkhorn_estimator=SG, sinkhorn_reference=lebesgue, batch_size=5, epochs=50, lr=0.002, log_epoch=5, return_best=True, early_stopping=True, n_logs_no_change=5, tol_percentage=0.05
+2026-11-12 15:01:12,169 [INFO] dataset: 23 train and 7 validation rollouts of 3000 steps (dt = 1 ms, horizon 3.00 s)
+2026-11-12 15:01:12,173 [INFO] controller: SSM_MASSAI with 1008 parameters
+2026-11-12 15:01:12,173 
+[INFO] before training
+2026-11-12 15:01:12,413     PD only (u = 0), validation      loss = 30.0055 -- collisions: 1382 time steps in 7/7 rollouts -- min distance from the surface = -0.0581 m
+2026-11-12 15:01:15,674     untrained PB, validation         loss = 227.9487 -- collisions: 759 time steps in 7/7 rollouts -- min distance from the surface = -0.0555 m
+2026-11-12 15:01:15,674 
+------------ Begin training ------------
+2026-11-12 15:02:17,308 Epoch: 0 --- train loss: 144.50 ---||--- validation loss: 126.19 (best so far) ---||--- elapsed time: 62 s
+2026-11-12 15:07:32,496 Epoch: 5 --- train loss: 17.19 ---||--- validation loss: 21.50 (best so far) ---||--- elapsed time: 377 s
+2026-11-12 15:12:47,771 Epoch: 10 --- train loss: 20.24 ---||--- validation loss: 13.89 (best so far) ---||--- elapsed time: 692 s
+2026-11-12 15:18:03,413 Epoch: 15 --- train loss: 16.82 ---||--- validation loss: 11.19 (best so far) ---||--- elapsed time: 1008 s
+2026-11-12 15:23:18,075 Epoch: 20 --- train loss: 7.74 ---||--- validation loss: 9.49 (best so far) ---||--- elapsed time: 1322 s
+2026-11-12 15:28:35,404 Epoch: 25 --- train loss: 16.11 ---||--- validation loss: 8.29 (best so far) ---||--- elapsed time: 1640 s
+2026-11-12 15:34:00,928 Epoch: 30 --- train loss: 14.75 ---||--- validation loss: 7.22 (best so far) ---||--- elapsed time: 1965 s
+2026-11-12 15:39:22,154 Epoch: 35 --- train loss: 5.30 ---||--- validation loss: 6.57 (best so far) ---||--- elapsed time: 2286 s
+2026-11-12 15:44:49,410 Epoch: 40 --- train loss: 10.60 ---||--- validation loss: 5.93 (best so far) ---||--- elapsed time: 2614 s
+2026-11-12 15:50:07,209 Epoch: 45 --- train loss: 5.66 ---||--- validation loss: 5.32 (best so far) ---||--- elapsed time: 2932 s
+2026-11-12 15:55:26,902 Epoch: 50 --- train loss: 5.79 ---||--- validation loss: 4.91 (best so far) ---||--- elapsed time: 3251 s
+2026-11-12 15:55:27,384 [INFO] saved trained model.
+2026-11-12 15:55:27,384 
+[INFO] after training
+2026-11-12 15:55:31,464     trained PB, train                loss = 6.8632 -- collisions: 418 time steps in 4/23 rollouts -- min distance from the surface = -0.0536 m
+2026-11-12 15:55:34,928     trained PB, validation           loss = 4.9056 -- collisions: 43 time steps in 1/7 rollouts -- min distance from the surface = -0.0015 m
+2026-11-12 15:55:35,226 [INFO] results saved in /home/ema02rossi/Desktop/Tesi di laurea Magistrale/DRO_PB_via_SSM/plants/franka/saved_results/perf_boost_franka_nominal_11_12_15_01_12

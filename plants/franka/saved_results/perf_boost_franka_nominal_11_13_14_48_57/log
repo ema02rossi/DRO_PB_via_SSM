@@ -1,0 +1,26 @@
+2026-11-13 14:48:57,502 [INFO] arguments: random_seed=5, num_threads=4, run_name=None, init_from=None, num_rollouts=30, validation_frac=0.25, substeps=10, horizon=3.0, dim_internal=8, output_amplification=5.0, massai_gamma=1000.0, saturate_u=True, q_weight=1.0, dq_weight=0.1, alpha_u=0.001, alpha_obst=10.0, act_dist=0.15, obstacle_radius=0.12, barrier_delta=0.001, alpha_jl=1000.0, jl_margin=0.1, dro=False, sinkhorn_lambda=500000.0, sinkhorn_eps=0.0001, sinkhorn_level=2, sinkhorn_estimator=SG, sinkhorn_reference=lebesgue, batch_size=5, epochs=200, lr=0.002, log_epoch=20, return_best=True, early_stopping=True, n_logs_no_change=5, tol_percentage=0.05
+2026-11-13 14:48:57,519 [INFO] dataset dataset_100Hz.pt: 23 train and 7 validation rollouts of 300 steps (PB at 100 Hz, horizon 3.00 s)
+2026-11-13 14:48:57,547 [INFO] controller: SSM_MASSAI with 1008 parameters
+2026-11-13 14:48:57,548 
+[INFO] before training
+2026-11-13 14:48:57,653     PD only (u = 0), validation      loss = 215.9512 -- collisions: 302 time steps in 7/7 rollouts -- min distance from the surface = -0.1180 m -- joint limits exceeded: 0 time steps in 0 rollouts -- max |u| = 0.0 Nm
+2026-11-13 14:48:58,187     untrained PB, validation         loss = 204.9185 -- collisions: 490 time steps in 7/7 rollouts -- min distance from the surface = -0.1058 m -- joint limits exceeded: 0 time steps in 0 rollouts -- max |u| = 87.0 Nm
+2026-11-13 14:48:58,187 
+------------ Begin training ------------
+2026-11-13 14:49:07,545 Epoch: 0 --- train loss: 178.35 ---||--- validation loss: 183.13 (best so far) ---||--- elapsed time: 9 s
+2026-11-13 14:52:02,553 Epoch: 20 --- train loss: 73.59 ---||--- validation loss: 98.10 (best so far) ---||--- elapsed time: 184 s
+2026-11-13 14:54:54,785 Epoch: 40 --- train loss: 11.18 ---||--- validation loss: 21.66 (best so far) ---||--- elapsed time: 357 s
+2026-11-13 14:57:47,633 Epoch: 60 --- train loss: 18.52 ---||--- validation loss: 19.69 (best so far) ---||--- elapsed time: 529 s
+2026-11-13 15:00:48,681 Epoch: 80 --- train loss: 40.95 ---||--- validation loss: 18.68 (best so far) ---||--- elapsed time: 710 s
+2026-11-13 15:03:43,351 Epoch: 100 --- train loss: 32.72 ---||--- validation loss: 17.55 (best so far) ---||--- elapsed time: 885 s
+2026-11-13 15:06:40,347 Epoch: 120 --- train loss: 31.64 ---||--- validation loss: 17.54 (best so far) ---||--- elapsed time: 1062 s
+2026-11-13 15:09:36,683 Epoch: 140 --- train loss: 27.33 ---||--- validation loss: 16.64 (best so far) ---||--- elapsed time: 1238 s
+2026-11-13 15:12:33,256 Epoch: 160 --- train loss: 18.40 ---||--- validation loss: 16.53 (best so far) ---||--- elapsed time: 1415 s
+2026-11-13 15:15:28,582 Epoch: 180 --- train loss: 30.79 ---||--- validation loss: 16.05 (best so far) ---||--- elapsed time: 1590 s
+2026-11-13 15:18:23,736 Epoch: 200 --- train loss: 28.39 ---||--- validation loss: 15.68 (best so far) ---||--- elapsed time: 1766 s
+2026-11-13 15:18:23,799 [INFO] saved trained model.
+2026-11-13 15:18:23,799 
+[INFO] after training
+2026-11-13 15:18:24,522     trained PB, train                loss = 22.6272 -- collisions: 256 time steps in 12/23 rollouts -- min distance from the surface = -0.1177 m -- joint limits exceeded: 115 time steps in 5 rollouts -- max |u| = 87.0 Nm
+2026-11-13 15:18:25,017     trained PB, validation           loss = 15.6771 -- collisions: 48 time steps in 2/7 rollouts -- min distance from the surface = -0.1003 m -- joint limits exceeded: 81 time steps in 2 rollouts -- max |u| = 87.0 Nm
+2026-11-13 15:18:25,314 [INFO] results saved in /home/ema02rossi/Desktop/Tesi di laurea Magistrale/DRO_PB_via_SSM/plants/franka/saved_results/perf_boost_franka_nominal_11_13_14_48_57
